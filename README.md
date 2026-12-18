@@ -1,85 +1,127 @@
+
 <p align="center">
-  <img src="./banner.svg" alt="Mohammad Z. Shah — Software Engineering, Computer Networking and IT" width="100%" />
+  <img src="./banner.svg" alt="Mohammad Z. Shah" width="100%">
 </p>
 
 ## About Me
 
 Computer Science graduate from SUNY Old Westbury with hands-on experience in software engineering, database management, computer networking, and IT support. Passionate about developing secure, scalable, and efficient software solutions while continuously expanding my technical expertise.
 
-<!-- Replace the LinkedIn placeholder with your profile URL before publishing. -->
 <p align="center">
-  <a href="YOUR_LINKEDIN_URL"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/Zshah2"><img src="https://img.shields.io/badge/GitHub-24292E?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="GitHub" /></a>
-  <a href="https://github.com/Zshah2?tab=repositories"><img src="https://img.shields.io/badge/Projects-163B65?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="Projects" /></a>
+  <a href="YOUR_LINKEDIN_URL">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
+  </a>
+  <a href="https://github.com/Zshah2">
+    <img src="https://img.shields.io/badge/GitHub-24292E?style=for-the-badge&logo=github&logoColor=white">
+  </a>
+  <a href="https://github.com/Zshah2?tab=repositories">
+    <img src="https://img.shields.io/badge/Projects-163B65?style=for-the-badge&logo=github&logoColor=white">
+  </a>
 </p>
 
 ---
 
 ## Technical Skills
 
-### Programming & Web Development
-![Programming and web development](https://skillicons.dev/icons?i=php,js,html,css,py)
-
-### Databases
-![MySQL](https://skillicons.dev/icons?i=mysql)
-
-Relational database design · SQL · Data normalization
-
-### Cloud & Development Tools
-![Development tools](https://skillicons.dev/icons?i=aws,linux,git,github,vscode)
-
-### Networking & IT
-
-IT support · Technical troubleshooting · Computer networking · System administration
+| Category | Technologies & Skills |
+|---|---|
+| Programming Languages | Python, PHP, JavaScript, SQL |
+| Web Development | HTML5, CSS3, Full-Stack Development |
+| Database Management | MySQL, Relational Database Design, Data Normalization (3NF) |
+| Cloud & Infrastructure | AWS EC2, Linux, Apache |
+| Development Tools | Git, GitHub, Visual Studio Code |
+| Networking & IT | TCP/IP, DNS, DHCP, Technical Troubleshooting |
+| Software Engineering | System Design, RBAC, Software Testing |
+| Project Management | Project Planning, Team Collaboration, Documentation |
 
 ---
 
 ## Featured Projects
 
-### [Ashford University — University Management System](https://github.com/Zshah2/AshfordUni)
+### Ashford University — Academic Management System
 
-Full-stack university management system developed as a Computer Science capstone project.
+A full-stack university management system developed as a Computer Science capstone project at SUNY Old Westbury. The platform integrates academic operations, student services, faculty management, and institutional reporting.
 
-- Role-based access for students, faculty, administrators, and statistics staff.
-- Course registration, academic scheduling, degree audits, and student records.
-- Relational database architecture, validation, and access controls.
-- AWS EC2 deployment and application testing.
+**Key Features**
+
+- Role-based authentication and authorization.
+- Student course registration and academic scheduling.
+- Academic transcripts and degree audits.
+- Faculty attendance, grading, and academic advising.
+- Administrative user and course management.
+- Institutional statistics and reporting.
+- Relational database architecture.
+- AWS EC2 deployment.
 
 **Technologies:** PHP, MySQL, JavaScript, HTML, CSS, AWS
 
+**Repository:** [Ashford University](https://github.com/Zshah2/Ashford26)
+
 ### C++ Compiler — In Development
 
-A learning-focused project exploring compiler architecture, lexical analysis, parsing, and code generation.
+A systems programming project focused on exploring compiler architecture and programming language implementation.
 
-**Focus:** C++, algorithms, programming language design, and systems programming.
+**Project Focus**
+
+- Lexical analysis and tokenization.
+- Syntax analysis and parsing.
+- Compiler architecture.
+- Code generation.
+- Algorithms and data structures.
+
+**Technologies:** C++
 
 ---
 
 ## Professional Experience
 
-### IT Help Desk | SUNY Old Westbury
+### IT Help Desk — SUNY Old Westbury
 
-- Provide technical support in a campus IT environment.
-- Troubleshoot hardware, software, and connectivity issues.
-- Develop practical problem-solving and technical communication skills.
-
-## Education
-
-**Computer Science — SUNY Old Westbury**
-
-## Currently Learning
-
-- C++ and compiler development
-- Software architecture and systems programming
-- Secure application development and cloud infrastructure
+- Provide technical support within a university IT environment.
+- Troubleshoot hardware, software, and network connectivity issues.
+- Assist users with technology-related problems.
+- Support daily IT operations and system functionality.
+- Develop practical technical problem-solving and communication skills.
 
 ---
 
-## GitHub Activity
+## Education
+
+**SUNY Old Westbury**
+
+Bachelor's Degree in Computer Science
+
+---
+
+## Certifications & Professional Development
+
+- **Google IT Support Professional Certificate** — Google
+- **Foundations of Project Management** — Google
+
+---
+
+## Currently Learning
+
+- C++ and Compiler Development
+- Advanced Software Engineering
+- Systems Programming
+- Computer Networking and Infrastructure
+- Cloud Computing and Cybersecurity
+
+---
+
+## Areas of Interest
+
+- Software Engineering
+- Computer Networking
+- Information Technology
+- Systems Programming
+- Database Architecture
+- Cloud Infrastructure
+- Cybersecurity
+
+---
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Zshah2&amp;show_icons=true&amp;theme=transparent&amp;hide_border=true" alt="GitHub statistics" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Zshah2&amp;layout=compact&amp;theme=transparent&amp;hide_border=true" alt="Repository languages" />
+  Building practical solutions through software, systems, and technology.
 </p>
-
-<p align="center">Building practical solutions through software, systems, and technology.</p>

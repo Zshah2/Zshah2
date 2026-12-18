@@ -38,24 +38,53 @@ Computer Science graduate from SUNY Old Westbury with hands-on experience in sof
 
 ## Featured Projects
 
-### Ashford University — Academic Management System
+### Ashford University — Flagship Capstone Project
 
-A full-stack university management system developed as a Computer Science capstone project at SUNY Old Westbury. The platform integrates academic operations, student services, faculty management, and institutional reporting.
+<p align="center">
+  <a href="https://github.com/Zshah2/Ashford26">
+    <img src="./ashford-banner.svg" alt="Ashford University Academic Management System" width="100%">
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/Zshah2/Ashford26">
+    <img src="https://img.shields.io/badge/View_Repository-24292E?style=for-the-badge&logo=github&logoColor=white">
+  </a>
+  <a href="https://github.com/Zshah2/Ashford26/blob/main/README.md">
+    <img src="https://img.shields.io/badge/Project_Overview-163B65?style=for-the-badge&logo=readme&logoColor=white">
+  </a>
+</p>
+
+A comprehensive full-stack university management system developed as a Computer Science capstone project at SUNY Old Westbury. The platform integrates academic operations, student services, faculty management, administrative controls, and institutional reporting.
+
+**Project Role:** Team Leader & Backend Developer
 
 **Key Features**
 
-- Role-based authentication and authorization.
-- Student course registration and academic scheduling.
-- Academic transcripts and degree audits.
+- Four independent role-based academic portals.
+- Authentication and role-based authorization.
+- Course registration and academic scheduling.
+- Student transcripts and degree audits.
 - Faculty attendance, grading, and academic advising.
-- Administrative user and course management.
+- Administrative user and academic management.
 - Institutional statistics and reporting.
-- Relational database architecture.
-- AWS EC2 deployment.
+- Relational database architecture and normalization.
+- Academic eligibility and prerequisite validation.
+- AWS EC2 deployment experience.
 
-**Technologies:** PHP, MySQL, JavaScript, HTML, CSS, AWS
+**Technology Stack**
 
-**Repository:** [Ashford University](https://github.com/Zshah2/Ashford26)
+| Component | Technology |
+|---|---|
+| Frontend | HTML, CSS, JavaScript |
+| Backend | PHP |
+| Database | MySQL |
+| Cloud Infrastructure | AWS EC2 |
+| Web Server | Apache |
+| Operating System | Linux |
+| Version Control | Git & GitHub |
+
+---
 
 ### C++ Compiler — In Development
 
